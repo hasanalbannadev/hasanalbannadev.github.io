@@ -240,7 +240,7 @@ export const projects = [
 // ---------- ----------
 export const experience = [
   {
-    title: "Lab Assistant (Computer Lab)",
+    title: "Lab Instructor (Computer Lab)",
     company: "Uttara University, Office of IT",
     period: "Dec 2025 - Present",
     points: [
