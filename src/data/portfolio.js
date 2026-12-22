@@ -145,6 +145,17 @@ export const projects = [
   // ---------------- Flutter ----------------
   {
     category: "flutter",
+    title: "Akhi Lifestyle App",
+    badge: "Flutter App",
+    description:
+      "A customer shopping app for Akhi Lifestyle with OTP login, category browsing, product details, wishlist and cart, coupon checkout with cash on delivery and mobile payment, order tracking, live chat, reviews, and returns and refunds.",
+    tech: ["Flutter", "Dart", "Riverpod", "REST API", "FastAPI"],
+    image: "/images/akhi-lifestyle-app.jpg",
+    github: "https://github.com/hasanalbannadev/akhi_lifestyle_android_app",
+  },
+
+  {
+    category: "flutter",
     title: "Task Manager App",
     badge: "Flutter App",
     description:
