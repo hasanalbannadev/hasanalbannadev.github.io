@@ -28,11 +28,6 @@ export const profile = {
   social: {
     github: "https://github.com/hasanalbannadev",
     linkedin: "https://www.linkedin.com/in/md-hasan-al-banna-632302233/",
-    x: "https://x.com/md_al_Banna",
-    facebook: "https://www.facebook.com/share/1C8b5e8VSN/",
-    instagram: "https://www.instagram.com/mdbanna4",
-    telegram: "https://t.me/+8801336913528",
-    whatsapp: "https://wa.me/8801580361198", 
   },
 };
 
@@ -40,11 +35,6 @@ export const profile = {
 const socialOrder = [
   ["github", "GitHub"],
   ["linkedin", "LinkedIn"],
-  ["x", "X"],
-  ["facebook", "Facebook"],
-  ["instagram", "Instagram"],
-  ["telegram", "Telegram"],
-  ["whatsapp", "WhatsApp"],
 ];
 
 // Hero, Footer ও Let's Connect — 
@@ -82,6 +72,7 @@ export const quickInfo = [
 
 
 export const skills = [
+  { name: "Dart", sub: "Programming Language", icon: "dart" },
   { name: "Flutter", sub: "Android App", icon: "flutter" },
   { name: "Riverpod", sub: "State Management", icon: "riverpod" },
   { name: "BLoC", sub: "State Management", icon: "bloc" },
