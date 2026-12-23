@@ -8,7 +8,7 @@ export const profile = {
   intro:
     "I build modern, fast and user-friendly Android apps with Flutter and connect them to REST APIs and Firebase. I'm passionate about clean code, performance and creating real-world solutions.",
   about:
-    "I specialize in building Android apps with Flutter, with state management, API integration and local storage. I also have experience in domain & hosting, server configuration, cloud computing and email/FTP server management. I love solving real-world problems and continuously learning new technologies.",
+    "I currently work as a Lab Instructor at Uttara University, Dhaka. I specialize in building Android apps with Flutter, with state management, API integration and local storage. I also have experience in domain & hosting, server configuration, cloud computing and email/FTP server management. I love solving real-world problems and continuously learning new technologies.",
   email: "albannamdhasan48@gmail.com",
   phone: "+880 1336-913528",
   location: "Kamarpara, Uttara, Dhaka",
