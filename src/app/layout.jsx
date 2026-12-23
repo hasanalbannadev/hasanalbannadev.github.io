@@ -5,7 +5,11 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Md. Hasan Al Banna",
-  "jobTitle": "Flutter Developer",
+  "jobTitle": ["Flutter Developer", "Lab Instructor"],
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "Uttara University"
+  },
   "url": "https://hasanalbannadev.github.io",
   "image": "https://hasanalbannadev.github.io/images/md-hasan-al-banna-flutter-developer.jpg",
   "address": {
@@ -32,7 +36,7 @@ export const metadata = {
   metadataBase: new URL("https://hasanalbannadev.github.io"),
   title: "Md. Hasan Al Banna — Flutter Developer in Dhaka, Bangladesh",
   description:
-    "Portfolio of Md. Hasan Al Banna, a Flutter Developer in Dhaka building Android apps with Dart, Riverpod, REST API and Firebase.",
+    "Md. Hasan Al Banna is a Lab Instructor at Uttara University and a Flutter Developer in Dhaka, building Android apps with Dart, Riverpod, REST API and Firebase.",
   keywords: [
     "Md Hasan Al Banna",
     "Hasan Al Banna",
