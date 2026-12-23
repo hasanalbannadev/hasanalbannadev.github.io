@@ -4,14 +4,14 @@
 export const profile = {
   firstName: "Hasan",
   lastName: "Al Banna",
-  role: "Flutter & Web Developer",
+  role: "Flutter Developer",
   intro:
-    "I build modern, fast and user-friendly web and mobile applications with Flutter and web technologies. I'm passionate about clean code, performance and creating real-world solutions.",
+    "I build modern, fast and user-friendly Android apps with Flutter and connect them to REST APIs and Firebase. I'm passionate about clean code, performance and creating real-world solutions.",
   about:
-    "I specialize in building modern, fast and responsive web and mobile applications with Flutter and web technologies. I have experience in domain & hosting, server configuration, cloud computing and email/FTP server management. I love solving real-world problems and continuously learning new technologies.",
+    "I specialize in building Android apps with Flutter, with state management, API integration and local storage. I also have experience in domain & hosting, server configuration, cloud computing and email/FTP server management. I love solving real-world problems and continuously learning new technologies.",
   email: "albannamdhasan48@gmail.com",
   phone: "+880 1336-913528",
-  location: "Uttara, Dhaka, Bangladesh",
+  location: "Kamarpara, Uttara, Dhaka",
   years: "4+",
 
 
@@ -59,15 +59,15 @@ export const navLinks = [
 // ---------- ----------
 export const heroHighlights = [
   { icon: "flutter", label: "Flutter" },
-  { icon: "code", label: "Web Development" },
+  { icon: "smartphone", label: "Android Apps" },
   { icon: "cloud", label: "Cloud & Server" },
 ];
 
 // ---------- Quick Info----------
 export const quickInfo = [
-  { icon: "target", label: "Focus", value: "Flutter & Web Development" },
+  { icon: "target", label: "Focus", value: "Android App Development (Flutter)" },
   { icon: "clock", label: "Availability", value: "Open for new opportunities" },
-  { icon: "pin", label: "Location", value: "Savar, Dhaka, Bangladesh" },
+  { icon: "pin", label: "Location", value: "Kamarpara, Uttara, Dhaka" },
 ];
 
 
@@ -234,7 +234,7 @@ export const experience = [
   {
     title: "Lab Instructor (Computer Lab)",
     company: "Uttara University, Office of IT",
-    period: "Dec 2025 - Present",
+    period: "10 Dec 2025 – Present",
     points: [
       "Lab classes as instructor and demonstrator; guide students on their projects",
       "Solve students' programming issues, plus software and network problems",
@@ -244,25 +244,16 @@ export const experience = [
   {
     title: "Officer",
     company: "Star Line Specialised Hospital (120 Bedded)",
-    period: "Jul 2024 – Nov 2025",
+    period: "11 Nov 2024 – 30 Nov 2025",
     points: [
       "Led ICT setup: LAN, WAN, CCTV and IP telephony with Cisco devices",
       "Installed and maintained Hospital Management System, backup and access control",
     ],
   },
   {
-    title: "Network Engineer",
-    company: "Rajar Online Communication",
-    period: "Nov 2023 – Jun 2024",
-    points: [
-      "24/7 network monitoring; MikroTik and Cisco POP router configuration",
-      "IP addressing, OSPF/BGP routing, VLAN, bandwidth management",
-    ],
-  },
-  {
     title: "Assistant Network Engineer (POP In-charge)",
     company: "Amber IT Ltd",
-    period: "Apr 2022 – Oct 2023",
+    period: "02 Apr 2022 – 30 Oct 2024",
     points: [
       "Managed POP infrastructure and fiber link troubleshooting",
       "LAN and WAN configuration for home and corporate clients",
