@@ -15,7 +15,7 @@ export default function About() {
             About Me
           </div>
           <h2 className="mt-2 text-[28px] font-bold leading-tight text-navy">
-            I&apos;m a Flutter &amp; Web Developer
+            I&apos;m a Flutter Developer
           </h2>
           <p className="mt-3 max-w-[560px] text-[13.5px] leading-[1.8] text-ink">{profile.about}</p>
 
