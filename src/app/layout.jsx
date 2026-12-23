@@ -5,12 +5,12 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Md. Hasan Al Banna",
-  "jobTitle": "Flutter & Next.js Developer",
+  "jobTitle": "Flutter Developer",
   "url": "https://hasanalbannadev.github.io",
-  "image": "https://hasanalbannadev.github.io/md-hasan-al-banna-flutter-developer.jpg",
+  "image": "https://hasanalbannadev.github.io/images/md-hasan-al-banna-flutter-developer.jpg",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Dhaka",
+    "addressLocality": "Uttara, Dhaka",
     "addressCountry": "Bangladesh"
   },
   "sameAs": [
@@ -20,9 +20,9 @@ const jsonLd = {
   "knowsAbout": [
     "Flutter",
     "Dart",
-    "Next.js",
-    "React",
-    "FastAPI",
+    "Riverpod",
+    "Firebase",
+    "REST API",
     "Mobile App Development",
     "Clean Architecture"
   ]
@@ -30,38 +30,20 @@ const jsonLd = {
 
 export const metadata = {
   metadataBase: new URL("https://hasanalbannadev.github.io"),
-  title: "Md. Hasan Al Banna — Top Flutter & Next.js Developer Bangladesh",
+  title: "Md. Hasan Al Banna — Flutter Developer in Dhaka, Bangladesh",
   description:
-    "Official portfolio of Md. Hasan Al Banna, a leading Flutter & Next.js Developer in Bangladesh specializing in cross-platform mobile apps, clean architecture, web applications, and server backend systems.",
+    "Portfolio of Md. Hasan Al Banna, a Flutter Developer in Dhaka building Android apps with Dart, Riverpod, REST API and Firebase.",
   keywords: [
     "Md Hasan Al Banna",
     "Hasan Al Banna",
     "Flutter Developer",
     "Flutter Developer Bangladesh",
-    "Best Flutter Developer Bangladesh",
-    "Top Flutter Developer Bangladesh",
     "Flutter Developer Dhaka",
-    "Hire Flutter Developer Bangladesh",
-    "Senior Flutter Developer",
-    "Flutter App Specialist",
-    "Dart Developer Bangladesh",
-    "Next.js Developer",
-    "Full Stack Developer Portfolio",
-    "Web Developer Bangladesh",
-    "Software Engineer Portfolio",
+    "Dart Developer",
     "Android App Developer",
-    "iOS App Developer",
-    "Mobile App Developer",
-    "Clean Architecture Flutter",
-    "Flutter Geolocator Developer",
-    "Flutter OpenStreetMap Expert",
-    "Flutter State Management Developer",
-    "Flutter FastAPI Developer",
-    "AI Mobile App Developer",
-    "Flutter Cross Platform Developer",
-    "Md Hasan Al Banna Flutter",
-    "Md Hasan Al Banna Software Engineer",
-    "Md Hasan Al Banna GitHub"
+    "Riverpod",
+    "Firebase",
+    "Clean Architecture Flutter"
   ],
   authors: [{ name: "Md. Hasan Al Banna" }],
   creator: "Md. Hasan Al Banna",
@@ -70,14 +52,14 @@ export const metadata = {
     google: "O3P1kNKZjFa4mDVIi5MgD2zNxy0WVP6oAX47IcpE3SY",
   },
   openGraph: {
-    title: "Md. Hasan Al Banna — Top Flutter & Next.js Developer Bangladesh",
-    description: "Professional portfolio showcasing mobile apps, clean architecture, and web development systems by Md. Hasan Al Banna.",
+    title: "Md. Hasan Al Banna — Flutter Developer in Dhaka, Bangladesh",
+    description: "Professional portfolio showcasing Flutter Android apps and clean architecture by Md. Hasan Al Banna.",
     url: "https://hasanalbannadev.github.io",
     siteName: "Md. Hasan Al Banna Portfolio",
     type: "website",
     images: [
       {
-        url: "/md-hasan-al-banna-flutter-developer.jpg",
+        url: "/images/md-hasan-al-banna-flutter-developer.jpg",
         width: 1200,
         height: 630,
         alt: "Md. Hasan Al Banna — Flutter Developer Bangladesh",
@@ -86,9 +68,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Md. Hasan Al Banna — Flutter & Next.js Developer Bangladesh",
-    description: "Professional portfolio showcasing Flutter mobile apps and web applications.",
-    images: ["/md-hasan-al-banna-flutter-developer.jpg"],
+    title: "Md. Hasan Al Banna — Flutter Developer in Dhaka, Bangladesh",
+    description: "Professional portfolio showcasing Flutter Android apps.",
+    images: ["/images/md-hasan-al-banna-flutter-developer.jpg"],
   },
   robots: {
     index: true,
