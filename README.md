@@ -4,7 +4,7 @@
 
 # Hasan Al Banna — Portfolio
 
-**Flutter & Web Developer**
+**Flutter Developer**
 
 A fast, responsive and SEO-ready personal portfolio built with Next.js, React and Tailwind CSS.
 
@@ -66,12 +66,21 @@ The site is exported as static files, so it needs no server. All content lives i
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/hasanalbannadev/akhi_lifestyle_android_app"><img src="docs/screenshots/projects/akhi-lifestyle-app.jpg" alt="Akhi Lifestyle App screenshot" width="100%" /></a>
+      <br />
+      <b>Akhi Lifestyle App</b><br />
+      <sub><b>Flutter</b> · Dart · Riverpod · REST API · FastAPI</sub>
+      <p>E-commerce shopping app with OTP login, wishlist and cart, coupon checkout, order tracking, live chat and reviews.</p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/hasanalbannadev/task_manager_app"><img src="docs/screenshots/projects/task-manager.jpg" alt="Task Manager App screenshot" width="100%" /></a>
       <br />
       <b>Task Manager App</b><br />
       <sub><b>Flutter</b> · Dart · REST API · JWT</sub>
       <p>JWT sign-in, OTP password recovery, a status dashboard and full task CRUD on a REST API.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/hasanalbannadev/calorie_tracker"><img src="docs/screenshots/projects/calorie-tracker.jpg" alt="Calorie Tracker App screenshot" width="100%" /></a>
       <br />
@@ -79,8 +88,6 @@ The site is exported as static files, so it needs no server. All content lives i
       <sub><b>Flutter</b> · Riverpod · Clean Architecture</sub>
       <p>Daily calorie summary with validated food entry, built with Riverpod and Clean Architecture.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/hasanalbannadev/chakri_Info"><img src="docs/screenshots/projects/chakri-info.jpg" alt="Chakri Info screenshot" width="100%" /></a>
       <br />
@@ -88,6 +95,8 @@ The site is exported as static files, so it needs no server. All content lives i
       <sub><b>Flutter</b> · Firebase · Firestore</sub>
       <p>Job circular listings by category, job search and a preparation section for previous questions.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/hasanalbannadev/holy_quran"><img src="docs/screenshots/projects/holy-quran.jpg" alt="Holy Quran &amp; Islamic Suite screenshot" width="100%" /></a>
       <br />
@@ -95,8 +104,6 @@ The site is exported as static files, so it needs no server. All content lives i
       <sub><b>Flutter</b> · Provider · just_audio · Adhan</sub>
       <p>Offline-first Quran with multi-language translations, prayer times, a digital tasbih and reciter selection.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/hasanalbannadev/mirror"><img src="docs/screenshots/projects/mirror.jpg" alt="Smart Mirror screenshot" width="100%" /></a>
       <br />
@@ -104,6 +111,8 @@ The site is exported as static files, so it needs no server. All content lives i
       <sub><b>Flutter</b> · Camera · Gal · SharePlus</sub>
       <p>Live camera mirror with zoom, studio lighting modes, timers and an in-app gallery.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/hasanalbannadev/akhi_admin_panel"><img src="docs/screenshots/projects/akhi-admin.jpg" alt="Akhi Lifestyle Admin Panel screenshot" width="100%" /></a>
       <br />
@@ -111,8 +120,6 @@ The site is exported as static files, so it needs no server. All content lives i
       <sub><b>Web</b> · Next.js · React · FastAPI</sub>
       <p>E-commerce admin for products, orders, payments, customers, reports and staff roles.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/hasanalbannadev/visitors_hadir"><img src="docs/screenshots/projects/hadir-visitors.jpg" alt="Hadir Visitors screenshot" width="100%" /></a>
       <br />
@@ -120,6 +127,8 @@ The site is exported as static files, so it needs no server. All content lives i
       <sub><b>Web</b> · Next.js · TypeScript · Tailwind CSS</sub>
       <p>Bilingual English and Arabic business website with SEO and automated CI/CD deployment.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="docs/screenshots/projects/cloud-server.jpg" alt="Cloud &amp; Server Management screenshot" width="100%" />
       <br />
