@@ -115,7 +115,6 @@ function Group({ group }) {
   if (all.length === 0) return null;
 
   const hasMore = all.length > group.limit; // শুধু তখনই "View All" দেখাবে
-  const list = expanded ? all : all.slice(0, group.limit);
 
   return (
     <div className="mt-8">
@@ -134,13 +133,12 @@ function Group({ group }) {
       </div>
 
       <div className={group.columns === 2 ? "grid gap-5 lg:grid-cols-2" : "grid gap-5"}>
-        {list.map((p) =>
-          group.key === "cloud" ? (
-            <CloudCard key={p.title} p={p} />
-          ) : (
-            <ProjectCard key={p.title} p={p} />
-          )
-        )}
+        {/* সব কার্ড পেজে থাকে (যাতে Google পড়তে পারে); limit এর পরেরগুলো লুকানো */}
+        {all.map((p, i) => (
+          <div key={p.title} className={expanded || i < group.limit ? "contents" : "hidden"}>
+            {group.key === "cloud" ? <CloudCard p={p} /> : <ProjectCard p={p} />}
+          </div>
+        ))}
       </div>
     </div>
   );
